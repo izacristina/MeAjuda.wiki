@@ -8,19 +8,39 @@
 
 <p align="justify">O sistema x é um fórum mobile colaborativo, voltado para temas relacionados às disciplinas do Ensino Médio da educação brasileira, que visa incentivar os estudantes através da "gamificação" do aplicativo e da versatilidade nas opções de colaboração com o fórum.</p>
 
-## 2. Posiconamento
+## 2. Posicionamento
 
 ### 2.1. Oportunidade de Negócio
 
-<p align="justify">Segundo Morán (2015), a aprendizagem é melhor quando se une a personalização, que diz respeito ao incentivo individual, à colaboração - que é a aprendizagem em conjunto - através de práticas, jogos, dentre outros. Em adição, conforme Fardo (2013), games são poderosas ferramentas para potencializar aprendizagens. 
+<p align="justify">Segundo Morán (2015), a aprendizagem é melhor quando se une a personalização, que diz respeito ao incentivo individual, à colaboração - que é a aprendizagem em conjunto - através de práticas, jogos, dentre outros. Em adição, conforme Fardo (2013), games são poderosas ferramentas para potencializar aprendizagens.</p>
 
-Segundo dados da Organização para Cooperação e Desenvolvimento Econômico (OCDE), o Brasil está entre os 10 países com o maior percentual de alunos com os níveis mais baixos de desempenho, e uma das medidas que países que hoje estão entre os melhores nesse ranking tomaram foi trabalhar com a comunidade para ajudar esses alunos.
+<p align="justify">Segundo dados da Organização para Cooperação e Desenvolvimento Econômico (OCDE), o Brasil está entre os 10 países com o maior percentual de alunos com os níveis mais baixos de desempenho, e uma das medidas que países que hoje estão entre os melhores nesse ranking tomaram foi trabalhar com a comunidade para ajudar esses alunos.</p>
 
-Unindo estas três informações, percebeu-se que um aplicativo que permitisse a aprendizagem colaborativa dos estudantes através de fóruns e motivasse-os através da gamificação, poderia ser útil na melhoria do desempenho dos estudantes brasileiros, visto que é uma forma de trabalhar com a comunidade.
+<p align="justify">Unindo estas três informações, percebeu-se que um aplicativo que permitisse a aprendizagem colaborativa dos estudantes através de fóruns e motivasse-os através da "gamificação", poderia ser útil na melhoria do desempenho dos estudantes brasileiros, visto que é uma forma de trabalhar com a comunidade.</p>
 
 ### 2.2. Descrição do Problema
 
+<p align="justify">Com o baixo desempenho do estudante e o avanço da tecnologia, nem sempre os meios tradicionais de ensino se mostram motivadores, visto que estes "faziam sentido quando o acesso à informação era difícil. Com a Internet e a divulgação aberta de muitos cursos e materiais, podemos aprender em qualquer lugar, a qualquer hora e com muitas pessoas diferentes" (MORÁN, 2015)</p>.
 
+
+<table style="width:100%">
+  <tr>
+    <td><b>O problema do</b></td>
+    <td>Baixo desempenho dos estudantes</td> 
+  </tr>
+  <tr>
+    <td><b>Afeta</b></td>
+    <td>a educação brasileira e seus envolvidos (estudantes, educadores, pais, administradores)</td> 
+  </tr>
+  <tr>
+    <td><b>cujo impacto é</b></td>
+    <td>Dificuldade em vestibulares, concursos e nas disciplinas escolares</td> 
+  </tr>
+   <tr>
+    <td><b>e uma boa solução seria</b></td>
+    <td>Um aplicativo que incentiva a aprendizagem colaborativa através de fóruns com variadas opções de respostas (áudio, arquivo, vídeo, foto) e incentive o estudante através da "gamificação".</td> 
+  </tr>
+</table>
 
 ### 2.3. Sentença de Posição do Produto
 
