@@ -38,6 +38,15 @@
 
 ## 4. Casos de Uso
 
+Nesta iteração será implementado o caso de uso "Cadastrar Usuário", por ser o mais crítico do sistema.
+
 ## 5. Critérios de Avaliação
+
+* Conclusão de todas as atividades planejadas para a iteração
+
+* Aprovação dos artefatos por toda a equipe
+
+* Aprovação da implementação do caso de uso Cadastrar Usuário por toda equipe
+
 
 ## 6. Planejamento da Próxima Iteração
