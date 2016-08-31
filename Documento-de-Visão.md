@@ -20,7 +20,7 @@
 
 ### 2.2. Descrição do Problema
 
-<p align="justify">Com o baixo desempenho do estudante e o avanço da tecnologia, nem sempre os meios tradicionais de ensino se mostram motivadores, visto que estes "faziam sentido quando o acesso à informação era difícil. Com a Internet e a divulgação aberta de muitos cursos e materiais, podemos aprender em qualquer lugar, a qualquer hora e com muitas pessoas diferentes" (MORÁN, 2015)</p>.
+<p align="justify">Com o baixo desempenho do estudante e o avanço da tecnologia, nem sempre os meios tradicionais de ensino se mostram motivadores, visto que estes "faziam sentido quando o acesso à informação era difícil. Com a Internet e a divulgação aberta de muitos cursos e materiais, podemos aprender em qualquer lugar, a qualquer hora e com muitas pessoas diferentes" (MORÁN, 2015).</p>
 
 <table style="width:100%">
   <tr>
@@ -56,8 +56,7 @@
 |----|--------------------------|
 |Aluno do ensino médio|Aluno de qualquer instituição de ensino médio do país que deseje testar, aprimorar ou compartilhar seus conhecimentos através de fóruns de perguntas e respostas relativas a disciplinas estudadas no ensino médio.|
 |Administradores de instituições de ensino médio|Administradores de  instituições brasileiras de ensino médio que desejem  acompanhar o avanço de seus alunos e compará-lo com o de outras instituições que também possuam alunos cadastrados no aplicativo.|
-|Professores de instituições de ensino médio|
-Professores de instituições brasileiras de ensino médio que desejem, além de acompanhar o avanço de seus alunos, utilizar a ferramenta como forma de auxílio ao ensino.|
+|Professores de instituições de ensino médio|Professores de instituições brasileiras de ensino médio que desejem, além de acompanhar o avanço de seus alunos, utilizar a ferramenta como forma de auxílio ao ensino.|
 
 ## 4. Principais Necessidades dos Usuários
 
