@@ -22,23 +22,22 @@
 
 <p align="justify">Com o baixo desempenho do estudante e o avanço da tecnologia, nem sempre os meios tradicionais de ensino se mostram motivadores, visto que estes "faziam sentido quando o acesso à informação era difícil. Com a Internet e a divulgação aberta de muitos cursos e materiais, podemos aprender em qualquer lugar, a qualquer hora e com muitas pessoas diferentes" (MORÁN, 2015)</p>.
 
-
 <table style="width:100%">
   <tr>
     <td><b>O problema do</b></td>
-    <td>Baixo desempenho dos estudantes</td> 
+    <td>baixo desempenho dos estudantes</td> 
   </tr>
   <tr>
     <td><b>Afeta</b></td>
     <td>a educação brasileira e seus envolvidos (estudantes, educadores, pais, administradores)</td> 
   </tr>
   <tr>
-    <td><b>cujo impacto é</b></td>
-    <td>Dificuldade em vestibulares, concursos e nas disciplinas escolares</td> 
+    <td><b>Cujo impacto é</b></td>
+    <td>dificuldade em vestibulares, concursos e nas disciplinas escolares</td> 
   </tr>
    <tr>
-    <td><b>e uma boa solução seria</b></td>
-    <td>Um aplicativo que incentiva a aprendizagem colaborativa através de fóruns com variadas opções de respostas (áudio, arquivo, vídeo, foto) e incentive o estudante através da "gamificação".</td> 
+    <td><b>uma boa solução seria</b></td>
+    <td>um aplicativo que incentive a aprendizagem colaborativa através de fóruns com variadas opções de respostas (áudio, arquivo, vídeo, foto) e incentive o estudante individualmente através da "gamificação".</td> 
   </tr>
 </table>
 
