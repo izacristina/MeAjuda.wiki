@@ -47,11 +47,17 @@
 
 ### 3.1. Resumo dos Envolvidos
 
+|Nome|Descrição|Responsabilidade|
+|----|---------|----------------|
+
 ### 3.2. Resumo dos Usuários
 
-### 3.3. Perfil dos Envolvidos
-
-### 3.3. Perfil dos Usuários
+|Nome|Descrição/Responsabilidade|
+|----|--------------------------|
+|Aluno do ensino médio|Aluno de qualquer instituição de ensino médio do país que deseje testar, aprimorar ou compartilhar seus conhecimentos através de fóruns de perguntas e respostas relativas a disciplinas estudadas no ensino médio.|
+|Administradores de instituições de ensino médio|Administradores de  instituições brasileiras de ensino médio que desejem  acompanhar o avanço de seus alunos e compará-lo com o de outras instituições que também possuam alunos cadastrados no aplicativo.|
+|Professores de instituições de ensino médio|
+Professores de instituições brasileiras de ensino médio que desejem, além de acompanhar o avanço de seus alunos, utilizar a ferramenta como forma de auxílio ao ensino.|
 
 ## 4. Principais Necessidades dos Usuários
 
