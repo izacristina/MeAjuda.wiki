@@ -1,10 +1,6 @@
 # 1. Introdução
 
-## 1.1. Finalidade
-
-## 1.2. Escopo
-
-## 1.3. Visão Geral
+Este documento tem como objetivo apresentar e explicar as decisões arquiteturais relativas aos padrões, às restrições e demais características da arquitetura do sistema NOMEDOAPP.
 
 # 2. Representação da Arquitetura
 
