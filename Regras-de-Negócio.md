@@ -17,25 +17,37 @@ Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes 
 
 **Mutabilidade:** Baixa
 
+***
+
 **RN03** - O username não pode estar vinculado a outra conta no banco de dados.
 
 **Mutabilidade:** Baixa
+
+***
 
 **RN04** - Uma questão não pode existir fora de uma categoria.
 
 **Mutabilidade:** Média
 
+***
+
 **RN05** - Um usuário visitante não pode participar de um grupo privado.
 
 **Mutabilidade:** Baixa
+
+***
 
 **RN06** - Uma avaliação só poderá ser feita por usuários cadastrados.
 
 **Mutabilidade:** Baixa
 
+***
+
 **RN07** - Um grupo privado só poderá ser criado por usuários cadastrados.
 
 **Mutabilidade:** Baixa
+
+***
 
 **RN08** - Uma postagem só poderá ser respondida por usuários cadastrados.
 
