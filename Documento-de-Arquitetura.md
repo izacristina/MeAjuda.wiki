@@ -18,6 +18,8 @@
 
 ## 4.2. Diagrama de Casos de Uso
 
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Casos-de-Uso.png)
+
 ## 4.3. Descrição dos Casos de Uso
 
 # 5. Visão Lógica
