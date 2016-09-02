@@ -1,3 +1,13 @@
-# "Plano da Iteração":https://github.com/izacristina/Desenho2016-02/wiki/Plano-da-Itera%C3%A7%C3%A3o-1
+**Modelagem de Negócios**
+# "Regras de Negócio":https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio
+
+**Requisitos**
 # "Documento de Visão":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Vis%C3%A3o
+
+**Análise e Design**
 # "Documento de Arquitetura":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Arquitetura
+
+**Gerência de Projeto**
+# "Plano da Iteração":https://github.com/izacristina/Desenho2016-02/wiki/Plano-da-Itera%C3%A7%C3%A3o-1
+
+
