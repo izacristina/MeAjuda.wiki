@@ -10,7 +10,7 @@
 
 1. O usuário inicia o aplicativo
 2. O usuário  clica no botão “Cadastrar-se” [FA01] [FA02]
-3. O usuário preenche as  informações do cadastro [RN01] [FE01] [FA01] [FA02]
+3. O usuário preenche as  informações do cadastro [RN01] [RN02] [RN03] [FE01] [FA01] [FA02]
 4. O botão “Enviar” é pressionado
 5. Uma mensagem informa o usuário que o cadastro foi efetuado
 
