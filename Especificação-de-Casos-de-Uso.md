@@ -1,6 +1,6 @@
 # UC01 - Cadastrar Usuário
 
-**Descrição:** Um usuário ainda não registrado no aplicativo deseja efetuar seu cadastro no aplicativo Me aAuda para ter acesso a mais funcionalidades restritas a quem já é cadastrado no aplicativo.
+**Descrição:** Um usuário ainda não registrado no aplicativo deseja efetuar seu cadastro no aplicativo Me Ajuda para ter acesso a mais funcionalidades restritas a quem já é cadastrado no aplicativo.
 
 **Ator:** Usuário Visitante
 
@@ -10,7 +10,7 @@
 
 1. O usuário inicia o aplicativo
 2. O usuário  clica no botão “Cadastrar-se” [FA01] [FA02]
-3. O usuário preenche as  informações do cadastro [RN01] [RN02] [RN03] [FE01] [FA01] [FA02]
+3. O usuário preenche as  informações do cadastro [ [RN01] [RN02] [RN03] ](https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio) [FE01] [FA01] [FA02]
 4. O botão “Enviar” é pressionado
 5. Uma mensagem informa o usuário que o cadastro foi efetuado
 
