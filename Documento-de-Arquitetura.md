@@ -1,6 +1,6 @@
 # 1. Introdução
 
-<p align="justify">Este documento tem como objetivo apresentar e explicar as decisões arquiteturais relativas aos padrões, às restrições e demais características da arquitetura do sistema NOMEDOAPP.</p>
+<p align="justify">Este documento tem como objetivo apresentar e explicar as decisões arquiteturais relativas aos padrões, às restrições e demais características da arquitetura do sistema MeAjuda!.</p>
 
 # 2. Representação da Arquitetura
 
