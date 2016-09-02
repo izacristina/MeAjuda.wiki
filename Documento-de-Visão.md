@@ -2,11 +2,11 @@
 
 ### 1.1. Finalidade
 
-<p align="justify">O propósito deste documento é estabelecer uma visão geral sobre o sistema x, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará, além disso, visa também definir os principais envolvidos no projeto.</p>
+<p align="justify">O propósito deste documento é estabelecer uma visão geral sobre o sistema Me Ajuda, definindo suas necessidades e características gerais, baseadas nas necessidades dos usuários finais, suas causas e como o sistema as solucionará, além disso, visa também definir os principais envolvidos no projeto.</p>
 
 ### 1.2. Escopo
 
-<p align="justify">O sistema x é um fórum mobile colaborativo, voltado para temas relacionados às disciplinas do Ensino Médio da educação brasileira, que visa incentivar os estudantes através da "gamificação" do aplicativo e da versatilidade nas opções de colaboração com o fórum.</p>
+<p align="justify">O sistema Me Ajuda é um fórum mobile colaborativo, voltado para temas relacionados às disciplinas do Ensino Médio da educação brasileira, que visa incentivar os estudantes através da "gamificação" do aplicativo e da versatilidade nas opções de colaboração com o fórum.</p>
 
 ## 2. Posicionamento
 
@@ -80,9 +80,9 @@
 | Alunos     | Alunos de graduação do curso de Engenharia de Software da Universidade de Brasília, cursando a disciplina de Desenho de software | Desenvolver todo o projeto, com base em conhecimentos adquiridos no curso e na disciplina.|
 | Monitores | Ex alunos da disciplina de Desenho de Software, monitores da disciplina | Dão suporte à equipe do projeto tirando dúvidas e dando treinamentos |
 
-#### 3.1.1. Perfil dos Envolvidos
+### 3.1.1. Perfil dos Envolvidos
 
-##### 3.1.1.1. Alunos
+#### 3.1.1.1. Alunos
 
 **Representante**
 Geovanni Oliveira
@@ -103,7 +103,7 @@ Alunos da graduação do curso Engenharia de Software da disciplina Desenho de S
 **Envolvimento**
 Alto
 
-##### 3.1.1.2. Professor
+#### 3.1.1.2. Professor
 
 **Representante**
 Milene Serrano
@@ -121,7 +121,7 @@ Professora da Universidade de Brasília da disciplina de Desenho de Software
 **Envolvimento**
 Alto
 
-##### 3.1.1.3. Monitores
+#### 3.1.1.3. Monitores
 
 **Representante**
 Ebenezer Silva
@@ -217,3 +217,5 @@ Médio
 </ul>
 
 ## 8. Restrições
+
+<p align="justify">O aplicativo é restrito ao uso em aplicativos com o sistema operacional Android com uma versão igual ou superior à 4.4 (KitKat), além disso, o usuário necessitará de acesso à internet para utilizá-lo</p>
