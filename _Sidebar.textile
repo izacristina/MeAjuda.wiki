@@ -5,6 +5,7 @@
 **Requisitos**
 # "Documento de Visão":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Vis%C3%A3o
 # "Documento de Caso de Uso":https://github.com/izacristina/Desenho2016-02/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso
+# "Especificação Suplementar":https://github.com/izacristina/Desenho2016-02/wiki/Especifica%C3%A7%C3%A3o-suplementar
 
 **Análise e Design**
 # "Documento de Arquitetura":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Arquitetura
