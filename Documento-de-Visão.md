@@ -84,11 +84,11 @@
 
 #### 3.1.1.1. Alunos
 
-**Representante**
-Geovanni Oliveira
-Izabela Cardoso
-Igor Ribeiro
-Julliana Almeida
+**Representante**<br>
+Geovanni Oliveira<br>
+Izabela Cardoso<br>
+Igor Ribeiro<br>
+Julliana Almeida<br>
 
 **Descrição**
 Desenvolvedores do projeto
@@ -123,9 +123,9 @@ Alto
 
 #### 3.1.1.3. Monitores
 
-**Representante**
-Ebenezer Silva
-Rafael Akiyoshi
+**Representante**<br>
+Ebenezer Silva<br>
+Rafael Akiyoshi<br>
 
 **Descrição**
 Auxiliar do projeto
