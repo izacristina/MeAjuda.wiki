@@ -52,3 +52,10 @@ Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes 
 **RN08** - Uma postagem só poderá ser respondida por usuários cadastrados.
 
 **Mutabilidade:** Baixa
+
+
+**RN02** - Avaliação de postagem.
+
+**Mutabilidade:** Baixa
+
+Para avaliar uma postagem o usuário pode optar por positivo ou negativo.
