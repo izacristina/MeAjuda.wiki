@@ -24,7 +24,9 @@
 ###4. Confiabilidade  
 * O sistema deve estar disponível 24 horas por dia, 7 dias por semana.  
 * O sistema deve se recuperar de erros voltando ao estado anterior ao erro.  
+
 ###5. Desempenho  
 * O aplicativo deve responder as requisições do usuário com um tempo máximo de 2 segundos.  
+
 ###6. Suportabilidade  
-O aplicativo deve funcionar em qualquer aparelho android com versão igual ou superior ao android 4.4 (kitkat)  
+* O aplicativo deve funcionar em qualquer aparelho android com versão igual ou superior ao android 4.4 (kitkat)  
