@@ -43,12 +43,102 @@
 
 ### 2.3. Sentença de Posição do Produto
 
+<table style="width:100%">
+  <tr>
+    <td><b>Para</b></td>
+    <td>Estudantes e envolvidos na área da educação como diretores, pais de alunos, governo</td> 
+  </tr>
+  <tr>
+    <td><b>Que</b></td>
+    <td>Queiram encontrar ou compartilhar conhecimentos para aprendizagem ganhando pontos e/ou analisar os resultados dos estudantes das escolas no aplicativo</td> 
+  </tr>
+  <tr>
+    <td><b>O</b></td>
+    <td>Me Ajuda</td> 
+  </tr>
+   <tr>
+    <td><b>Que</b></td>
+    <td>Permite compartilhar conteúdo, fazer questões e respondê-las, além de permitir acompanhar o desempenho dos alunos das escolas no app</td> 
+  </tr>
+  <tr>
+    <td><b>Ao contrário</b></td>
+    <td>De meios tradicionais de ensino e dos fóruns na web</td> 
+  </tr>
+  <tr>
+    <td><b>Nosso produto</b></td>
+    <td>Motiva o estudante permitindo que quanto mais ele faça questões de amplo interesse, dê respostas úteis e compartilhe bom conteúdo, ele ganhe pontos e classificação no aplicativo, além de possuir diversas formas para compartilhar</td> 
+  </tr>
+</table>
+
 ## 3. Descrição dos Envolvidos e Usuários
 
 ### 3.1. Resumo dos Envolvidos
 
-|Nome|Descrição|Responsabilidade|
-|----|---------|----------------|
+| Nome        | Descrição| Responsabilidade|
+| ------------- |:-------------:| -----:|
+| Professor      | Professora da Universidade de Brasília. | Responsável por transmitir conhecimentos, auxiliar no andamento do projeto e avaliá-lo |
+| Alunos     | Alunos de graduação do curso de Engenharia de Software da Universidade de Brasília, cursando a disciplina de Desenho de software | Desenvolver todo o projeto, com base em conhecimentos adquiridos no curso e na disciplina.|
+| Monitores | Ex alunos da disciplina de Desenho de Software, monitores da disciplina | Dão suporte à equipe do projeto tirando dúvidas e dando treinamentos |
+
+#### 3.1.1. Perfil dos Envolvidos
+
+##### 3.1.1.1. Alunos
+
+**Representante**
+Geovanni Oliveira
+Izabela Cardoso
+Igor Ribeiro
+Julliana Almeida
+
+**Descrição**
+Desenvolvedores do projeto
+
+**Tipo**
+Alunos da graduação do curso Engenharia de Software da disciplina Desenho de Software
+
+**Responsabilidades**
+- Planejar, monitorar e controlar o projeto do aplicativo
+- Desenvolver o aplicativo
+
+**Envolvimento**
+Alto
+
+##### 3.1.1.2. Professor
+
+**Representante**
+Milene Serrano
+
+**Descrição**
+Auxiliar do projeto
+
+**Tipo**
+Professora da Universidade de Brasília da disciplina de Desenho de Software
+
+**Responsabilidades**
+- Conceder conhecimento à equipe
+- Avaliar projeto e produto
+
+**Envolvimento**
+Alto
+
+##### 3.1.1.3. Monitores
+
+**Representante**
+Ebenezer Silva
+Rafael Akiyoshi
+
+**Descrição**
+Auxiliar do projeto
+
+**Tipo**
+Ex-alunos da disciplina de Desenho de Software
+
+**Responsabilidades**
+- Tirar dúvidas da equipe durante o projeto
+- Conceder treinamentos à equipe
+
+**Envolvimento**
+Médio
 
 ### 3.2. Resumo dos Usuários
 
@@ -60,10 +150,70 @@
 
 ## 4. Principais Necessidades dos Usuários
 
+ <table>
+  <tr>
+    <th>Necessidade</th>
+    <th>Problemas</th>
+    <th>Solução Atual</th>
+    <th>Solução Proposta</th>
+  </tr>
+  <tr>
+    <td>O usuário deseja sanar uma dúvida</td>
+    <td>O usuário tem dificuldade de entender a solução de uma questão</td>
+    <td>Fóruns em sites com poucos métodos para elaborar e responder questões</td>
+    <td>Aplicativo mobile com fóruns  em que a resposta pode ser enviada por áudio, texto, imagens, vídeos e anexo de arquivos, expandindo a possibilidade do usuário entender a questão</td>
+  </tr>
+  <tr>
+    <td rowspan="2">O usuário deseja melhorar seu desempenho na escola, concursos e vestibulares</td>
+    <td>O usuário se sente desmotivado a estudar</td>
+    <td>Grupos de estudo, meios alternativos de ensino</td>
+    <td>Aplicativo mobile com fóruns voltados para temas educacionais divididos em categorias, que permite o usuário fazer perguntas sobre temas específicos</td>
+  </tr>
+  <tr>
+    <td>O usuário tem dificuldade em encontrar informações e questões que possam ajudá-lo a testar e aprimorar seus conhecimentos</td>
+    <td>Sites de pesquisa com respostas muitas vezes amplas</td>
+    <td>Aplicativo mobile com fóruns “gamificados”, onde o usuário ascende no aplicativo, conquistando medalhas e classificações superiores, e permite a criação de grupos privados para estudo</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Diretores e administradores da área da educação desejam visualizar estatísticas sobre o desempenho de seus estudantes e compará-lo a outras instituições</td>
+    <td>Pouca praticidade em analisar registros de resultados de provas</td>
+    <td rowspan="2">Análise de dados abertos do governo, registro de resultados de provas</td>
+    <td rowspan="2">Estatísticas geradas pelo aplicativo sobre o desempenho dos estudantes registrados na escola nos fóruns do aplicativo</td>
+  </tr>
+  <tr>
+    <td>Dados abertos do governo atualizados com pouca frequência</td>
+  </tr>
+  <tr>
+    <td>O professor deseja estimular os estudantes a praticar o conteúdo em casa</td>
+    <td>Estudantes desinteressados em praticar o conteúdo em casa</td>
+    <td>Desafios, integração com ambientes virtuais</td>
+    <td>Aplicativo mobile que permita ao professor criar grupos privados para a turma discutir questões e sugerir conteúdos</td>
+  </tr>
+</table> 
+
 ## 5. Alternativas e Concorrências
 
 ## 6. Visão Geral do Produto
 
+### 6.1. Perspectiva do Produto
+
+<p align="justify">Espera-se que o produto fomente a educação no Brasil, tornando os estudantes e outros usuários interessados em conteúdos educacionais mais motivados a estudar, compartilhando e buscando conhecimentos através dos fóruns e crescendo no ranking do app através disso.</p>
+
+<p align="justify">Além disso, espera-se também que o aplicativo possa ser uma ferramenta para os professores utilizarem em complemento às aulas, permitindo a criação de grupos privados para a turma responder e discutir uma questão passada pelo professor, ou até mesmo para a turma discutir postagens sobre determinado assunto.</p>
+
+<p align="justify">Por fim, espera-se que o aplicativo possa prover retorno para diretores, administradores das escolas e pais dos estudantes, mostrando o desempenho dos alunos da escola, permitindo compará-lo com outras, além de mostrar também informações sobre a escola, como infraestrutura, contato e notas em avaliações do IDEB.</p>
+
 ## 7. Recursos do Produto
+
+<ul>
+<li><p align="justify"><b>Gerenciamento de usuários:</b> Esta funcionalidade permite que o usuário gerencie suas informações dentro do aplicativo.</li></p>
+
+<li><p align="justify"><b>Acompanhamento de escolas:</b> Esta funcionalidade permite que o usuário visualize informações sobre as escolas brasileiras e acompanhe o desempenho, no aplicativo, dos estudantes registrados como estudantes dessa escola, visualizando o ranking das melhores escolas no aplicativo.</li></p>
+
+<li><p align="justify"><b>Gerenciamento de Forúns:</b> Esta funcionalidade permite que o usuário faça postagens de questões ou compartilhe conteúdos através de áudio, texto ou anexo de um documento, imagem ou vídeo. Além de avaliar postagens e respostas, mostrando o quanto a postagem foi útil e dando pontos ao ator dela.</li></p>
+
+<li><p align="justify"><b>Ranking de usuários:</b> Esta funcionalidade permite que o usuário ganhe pontos, subindo de classificação conforme faz postagens e respostas úteis, recebendo avaliações positivas, além de ganhar medalhas por suas conquistas no aplicativo.</li></p>
+
+</ul>
 
 ## 8. Restrições
