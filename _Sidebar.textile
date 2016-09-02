@@ -1,8 +1,11 @@
 **Modelagem de Negócios**
 # "Regras de Negócio":https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio
+# "Modelo de Domínio":https://github.com/izacristina/Desenho2016-02/wiki/Modelo-de-Dom%C3%ADnio
 
 **Requisitos**
 # "Documento de Visão":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Vis%C3%A3o
+# "Documento de Caso de Uso":https://github.com/izacristina/Desenho2016-02/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso
+# "Especificação Suplementar":https://github.com/izacristina/Desenho2016-02/wiki/Especifica%C3%A7%C3%A3o-suplementar
 
 **Análise e Design**
 # "Documento de Arquitetura":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Arquitetura

@@ -50,3 +50,9 @@ Nesta iteração será implementado o caso de uso "Cadastrar Usuário", por ser 
 
 
 ## 6. Planejamento da Próxima Iteração
+
+* Refinar Documentos 
+
+* Criar Plano de Gamificação
+
+* Implementar casos de uso Fazer Login, Fazer Postagem, Visualizar Postagem e Avaliar Postagem
