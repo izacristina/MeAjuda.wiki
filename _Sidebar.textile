@@ -9,6 +9,7 @@
 
 **Análise e Design**
 # "Documento de Arquitetura":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Arquitetura
+# "Diagrama de Sequência": https://github.com/EduardoMoreira/Desenho-UnB-2016-01/wiki/Diagrama%20de%20Sequ%C3%AAncia%20do%20Sistema
 
 **Gerência de Projeto**
 # "Plano da Iteração":https://github.com/izacristina/Desenho2016-02/wiki/Plano-da-Itera%C3%A7%C3%A3o-1
