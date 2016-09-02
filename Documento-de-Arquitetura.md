@@ -29,3 +29,7 @@
 ## 5.2. Visão de Implementação
 
 <p align="justify">Na implementação, cada uma das camadas do padrão escolhido será representada através de pacotes. O pacote View deverá conter as activities (classes gerenciadoras de interface com o usuário) do projeto. De acordo com os padrões de desenvolvimento Android, os arquivos XML devem ficar em uma pasta separada das classes Java e por isso, apesar dos arquivos XML também integrarem a camada View, eles deverão ficar em um pasta separada, fora do pacote View. O pacote Presenter deverá conter as classes da camada Presenter e, de forma análoga, o pacote Model deverá conter as classes da camada Modelo.</p>
+
+* Diagrama de Classes
+
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Classes.png)
