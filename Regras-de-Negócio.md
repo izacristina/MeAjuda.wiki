@@ -1,0 +1,42 @@
+**RN01** - Campos de cadastro do usuário.
+
+**Mutabilidade:** Baixa
+
+Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes especificações:
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----|-------|---------------|-----|
+|Nome Completo|Texto com até 50 caracteres|Sim|-|
+|E-mail|Texto com até 150 caracteres|Sim|Padrão: exemplo@email.com|
+|Confirmação do E-mail|Texto com até 150 caracteres|Sim|Este tem que ser igual ao e-mail digitado anteriormente|
+|Senha|Texto com no mínimo 6 caracteres|Sim|-|
+|Confirmação da Senha|Texto com no mínimo 6 caracteres|Sim|Esta deve ser igual à senha digitada anteriormente|
+|Username|Texto com até 20 caracteres|Sim|-|
+
+**RN02** - O sistema permitirá apenas um e-mail por usuário no cadastro.
+
+**Mutabilidade:** Baixa
+
+**RN03** - O username não pode estar vinculado a outra conta no banco de dados.
+
+**Mutabilidade:** Baixa
+
+**RN04** - Uma questão não pode existir fora de uma categoria.
+
+**Mutabilidade:** Média
+
+**RN05** - Um usuário visitante não pode participar de um grupo privado.
+
+**Mutabilidade:** Baixa
+
+**RN06** - Uma avaliação só poderá ser feita por usuários cadastrados.
+
+**Mutabilidade:** Baixa
+
+**RN07** - Um grupo privado só poderá ser criado por usuários cadastrados.
+
+**Mutabilidade:** Baixa
+
+**RN08** - Uma postagem só poderá ser respondida por usuários cadastrados.
+
+**Mutabilidade:** Baixa
