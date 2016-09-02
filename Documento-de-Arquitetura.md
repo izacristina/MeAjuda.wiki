@@ -16,15 +16,19 @@
 
 ## 4.1. Atores
 
+Usuário visitante: Usuário que possui o aplicativo instalado em seu dispositivo mobile, mas ainda não está cadastrado na aplicação.
+
+Usuário cadastrado: Usuário que possui cadastro no aplicativo.
+
 ## 4.2. Diagrama de Casos de Uso
 
 ![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Casos-de-Uso.png)
 
-## 4.3. Descrição dos Casos de Uso
-
 # 5. Visão Lógica
 
 ## 5.1. Visão Geral
+
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Pacote.png)
 
 ## 5.2. Visão de Implementação
 
