@@ -53,8 +53,9 @@ Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes 
 
 **Mutabilidade:** Baixa
 
+***
 
-**RN02** - Avaliação de postagem.
+**RN09** - Avaliação de postagem.
 
 **Mutabilidade:** Baixa
 
