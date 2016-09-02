@@ -57,6 +57,6 @@ Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes 
 
 **RN09** - Avaliação de postagem.
 
-**Mutabilidade:** Baixa
+**Mutabilidade:** Média
 
 Para avaliar uma postagem o usuário pode optar por positivo ou negativo.
