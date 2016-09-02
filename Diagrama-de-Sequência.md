@@ -4,7 +4,7 @@
 
 ![](https://github.com/izacristina/Desenho2016-02/wiki/diagrama_sequencia.png)
 
-## 1. Usuário Cadastrado
+## 2. Usuário Cadastrado
 
 Além das ações do diagrama do usuário visitante, o usuário cadastrado também pode fazer as seguintes ações:
 
