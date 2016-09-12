@@ -9,4 +9,4 @@
 |Izabela Cristina| [@izacristina](https://github.com/izacristina) |
 |Igor Ribeiro| [@igorribeiroduarte](https://github.com/igorribeiroduarte) |
 |Geovanni Oliveira|[@geovannioj](https://github.com/geovannioj)|
-|Julliana Almeida|[@Julliana](https://github.com/Jullianaa)|
+|Julliana Almeida|[@Jullianaa](https://github.com/Jullianaa)|
