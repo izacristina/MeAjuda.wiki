@@ -18,6 +18,8 @@ O padrão Controller define quem deve lidar com os eventos do sistema. No Androi
 
 Além disso, pode-ser dizer que as Presenter também são um tipo Indireção, visto que funcionam como mediadoras entre a View e a Model.
 
+**Implementação no código:** [Classes do pacote Presenter](https://github.com/izacristina/Desenho2016-02/tree/devel/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter)
+
 ## 3. Invenção Pura
 
 O padrão da Invenção Pura é utilizado para atribuir um conjunto de responsabilidades altamente coeso a uma classe artificial que não represente um conceito do domínio do problema, apoiando a alta coesão, baixo acoplamento e reutilização de software. No projeto, o padrão foi aplicado através da criação de várias classes na camada DAO (Data Access Object). As classes desta camada aplicam este padrão pois:
@@ -25,4 +27,4 @@ O padrão da Invenção Pura é utilizado para atribuir um conjunto de responsab
 - São altamente coesas, isto é, cada classe tem a responsabilidade única de comunicar os dados da sua entidade referente da aplicação para o banco de dados e vice-versa.
 - São classes artificiais que não representam um conceito do domínio do problema.
 
-- Implementação no código: [Classes do pacote DAO](https://github.com/izacristina/Desenho2016-02/tree/devel/MeAjuda/app/src/main/java/com/mathheals/meajuda/dao)
+**Implementação no código:** [Classes do pacote DAO](https://github.com/izacristina/Desenho2016-02/tree/devel/MeAjuda/app/src/main/java/com/mathheals/meajuda/dao)
