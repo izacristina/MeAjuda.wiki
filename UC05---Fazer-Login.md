@@ -8,7 +8,7 @@
 
 ### Fluxo Principal
 1. O usuário inicia a aplicação e seleciona a opção "Entrar".
-2. O usuário preenche os campos solicitados. [RN13] [FE01] [FE02]
+2. O usuário preenche os campos solicitados. [ [RN14] ](https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio) [FE01] [FE02]
 3. O usuário clica no botão "Entrar"
 
 ### Fluxo de Exceção 01
