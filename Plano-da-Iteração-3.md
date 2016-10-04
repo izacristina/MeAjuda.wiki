@@ -8,13 +8,13 @@
 
 * **Atualizar Documentação e Código:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GRASP.
 
-* **Visualizar Postagem:**  Será especificado e implementado o Caso de Uso Fazer Login.
+* **Visualizar Tópico:**  Será especificado e implementado o Caso de Uso Visualizar Tópico.
 
-* **Avaliar Postagem:**  Será especificado e implementado o Caso de Uso Avaliar Postagem.
+* **Avaliar Tópico:**  Será especificado e implementado o Caso de Uso Avaliar Tópico.
 
 * **Visualizar Perfil:** Será especificado e implementado o Caso de Uso Visualizar Perfil.
 
-* **Responder Postagem:** Será especificado e implementado o Caso de Uso Responder Postagem.
+* **Responder Tópico:** Será especificado e implementado o Caso de Uso Responder Tópico.
 
 ## 3. Recursos
 
@@ -44,7 +44,7 @@ Nesta iteração serão implementados os casos de uso Visualizar, Avaliar Postag
 
 * Aprovação dos artefatos por toda a equipe
 
-* Aprovação da implementação do caso de uso Cadastrar Usuário por toda equipe
+* Aprovação da implementação dos caso de usos
 
 ## 6. Planejamento da Próxima Iteração
 
