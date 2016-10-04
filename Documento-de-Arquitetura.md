@@ -22,7 +22,7 @@ Usuário cadastrado: Usuário que possui cadastro no aplicativo.
 
 ## 4.2. Diagrama de Casos de Uso
 
-![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Casos-de-Uso.png)
+![](https://s17.postimg.org/4ffr2g12n/Use_Case_Diagram0.png)
 
 # 5. Visão Lógica
 
