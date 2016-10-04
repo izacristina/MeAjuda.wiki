@@ -1,4 +1,4 @@
-# UC03 - Visualizar Tópico
+# UC04 - Visualizar Tópico
 
 **Descrição:** Um usuário deseja visualizar tópico para ter acesso a mais informações sobre o tópico selecionado.
 
