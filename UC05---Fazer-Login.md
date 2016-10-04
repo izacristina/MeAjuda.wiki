@@ -1,4 +1,5 @@
-Descrição: Um usuário deseja fazer login para ter acesso a mais funcionalidades na aplicação.
+# UC05 - Fazer Login
+**Descrição:** Um usuário deseja fazer login para ter acesso a mais funcionalidades na aplicação.
 
 Ator: Usuário Visitante
 
