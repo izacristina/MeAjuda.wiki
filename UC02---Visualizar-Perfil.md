@@ -27,3 +27,9 @@
 1. O usuário pesquisa um usuário.
 3. O usuário seleciona algum dos resultados da pesquisa.
 2. O sistema volta para o passo 4 do fluxo principal.
+
+### Fluxo Alternativo 03
+
+1. O usuário visualiza o ranking de usuário.
+3. O usuário seleciona algum dos usuários do ranking.
+2. O sistema volta para o passo 4 do fluxo principal.
