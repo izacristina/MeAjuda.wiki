@@ -8,6 +8,10 @@ Além do padrão Creator nativo da Orientação a Objetos, onde as classes criam
 
 - **Tópico (Todo) e Resposta (Parte):** A resposta é uma resposta a um tópico, logo não existe resposta se não existe um tópico, dessa forma, o todo, no caso, o Tópico, deverá ser o responsável por disparar a criação da instância da parte (Resposta).
 
+- **Escola (Todo) e Infraestrutura (Parte):** Só existirá uma infraestrutura, se ela estiver vinculada à uma escola, logo o todo, a Escola, deverá ser responsável por disparar a criação da instância da parte (Infraestrutura).
+
+- **Escola (Todo) e Endereço (Parte):** De forma semelhante ao tópico acima, um endereço só existirá se estiver vinculado à uma escola, logo, o todo (Escola), deverá ser responsável por disparar a criação da instância da parte (Endereço).
+
 ## 2. Controller
 
 O padrão Controller define quem deve lidar com os eventos do sistema. No Android as Activities e Fragments disparam estes eventos, entretanto, no projeto MeAjuda? quem realmente define o que deve ser feito quando os eventos são disparados são as Presenters. Desta forma, as Activities e Fragments apenas captam os eventos, enquanto as Presenters definem o que fazer com eles, logo, são nelas que o padrão Controller foi aplicado.
