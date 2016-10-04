@@ -101,7 +101,7 @@ Para a criação de um tópico, os campos a serem preenchidos devem seguir as se
 |Conteúdo|Texto com tamanho livre|Sim|-|
 
 **RN13** - Visualizar tópico
-A funcionalidade visualizar tópico deve conter titulo, descrição, avaliação e autor.
+Um tópico deve conter titulo, descrição, avaliação e autor.
 
 **Mutabilidade:** Média
 
