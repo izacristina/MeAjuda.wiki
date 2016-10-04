@@ -12,7 +12,7 @@
 
 * **Listar Categorias:**  Será especificado e implementado o Caso de Uso Listar Categorias.
 
-* **Fazer Tópico:** Será especificado e implementado o Caso de Uso Fazer Tópico.
+* **Criar Tópico:** Será especificado e implementado o Caso de Uso Fazer Tópico.
 
 * **Listar Tópicos:** Será especificado e implementado o Caso de Uso Listar Tópicos.
 
