@@ -36,7 +36,7 @@
 
 ## 4. Casos de Uso
 
-Nesta iteração serão implementados os casos de uso Fazer Login, Listar Categorias, Fazer Postagem e Visualizar Postagem.
+Nesta iteração serão implementados os casos de uso Fazer Login, Listar Categorias, Criar Tópico e Visualizar Tópicos.
 
 ## 5. Critérios de Avaliação
 
