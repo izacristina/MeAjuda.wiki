@@ -15,4 +15,4 @@
 ### Fluxo Alternativo
 1. O usuário visualiza página de tópicos da categoria selecionada.
 2. O usuário pesquisa postagem com palavras chaves de seu interesse.
-3.  o usuário clica no tópico de sua preferência.
+3. O usuário clica no tópico de sua preferência.
