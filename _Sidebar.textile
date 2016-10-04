@@ -11,6 +11,8 @@
 # "Documento de Arquitetura":https://github.com/izacristina/Desenho2016-02/wiki/Documento-de-Arquitetura
 # "Diagrama de Sequência":https://github.com/izacristina/Desenho2016-02/wiki/Diagrama-de-Sequ%C3%AAncia
 
+**Padrões de Projeto**
+# "GRASP":https://github.com/izacristina/Desenho2016-02/wiki/GRASP
 **Gerência de Projeto**
 # "Plano da Iteração 01":https://github.com/izacristina/Desenho2016-02/wiki/Plano-da-Itera%C3%A7%C3%A3o-1
 # "Plano da Iteração 02":https://github.com/izacristina/Desenho2016-02/wiki/Plano-da-Itera%C3%A7%C3%A3o-2
