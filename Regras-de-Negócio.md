@@ -60,3 +60,24 @@ Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes 
 **Mutabilidade:** Média
 
 Para avaliar uma postagem o usuário pode optar por positivo ou negativo.
+
+**RN10** - Categorias Existentes.
+
+**Mutabilidade:** Baixa
+
+As categorias de tópicos são:
+- Português
+- Matemática
+- Inglês
+- Espanhol
+- Física
+- Química
+- Biologia
+- História
+- Geografia
+- Filosofia
+- Sociologia
+- Educação Física
+- Artes
+- Outras
+
