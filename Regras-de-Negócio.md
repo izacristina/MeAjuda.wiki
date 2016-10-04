@@ -89,3 +89,14 @@ As categorias de tópicos são:
 
  Ao visualizar um perfil, O usuário tem acesso ao primeiro nome, ultimo nome, nome de usuário, email, perguntas e respostas do usuário visitado.
 
+**RN12** - Dados de criação de um tópico
+
+**Mutabilidade:** Média
+
+Para a criação de um tópico, os campos a serem preenchidos devem seguir as seguintes especificações:
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----|-------|---------------|-----|
+|Título|Texto com até 500 caracteres|Sim|-|
+|Conteúdo|Texto com tamanho livre|Sim|-|
+
