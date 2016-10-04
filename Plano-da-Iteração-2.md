@@ -6,17 +6,15 @@
 
 ### 2.1. Atividades da Iteração
 
-* **Documento de Visão:**  Será desenvolvido o Documento de Visão, o qual apresenta uma visão geral sobre o produto, seus usuários e envolvidos.
+* **Atualizar Documentação:**  Toda a documentação desenvolvida será atualizada para acompanhar novas necessidades identificadas no projeto.
 
-* **Documento de Arquitetura:**  Será desenvolvida a primeira versão do Documento de Arquitetura. Esse documento inclui, nesta versão, o Diagrama de Caso de Uso, Diagrama de Classe e Diagrama de Pacotes, além da definição da arquitetura que será utilizada no projeto.
+* **Fazer Login:**  Será especificado e implementado o Caso de Uso Fazer Login.
 
-* **Regras de negócio:**  Serão documentadas as regras de negócio, sendo estas leis e regulamentos impostos ao negócio.
+* **Listar Categorias:**  Será especificado e implementado o Caso de Uso Listar Categorias.
 
-* **Modelo de domínio:** Será desenvolvido o Modelo de Domínio, que consiste em um modelo de objeto de negócios, ilustrando as entidades, atributos e relacionamentos necessários na construção do produto.
+* **Fazer Postagem:** Será especificado e implementado o Caso de Uso Fazer Postagem.
 
-* **Diagrama de sequência:** Será desenvolvido o Diagrama de Sequência do Sistema, o qual descreve a interação entre os atores e o sistema, organizados em ordem cronológica.
-
-* **Implementação do caso de uso Cadastrar Usuário:** Será implementado o caso de uso Cadastrar Usuário, visto que é um dos mais críticos do sistema, pois sem cadastros poucas funcionalidades podem ser executados.
+* **Listar Postagens:** Será especificado e implementado o Caso de Uso Listar Postagens.
 
 ## 3. Recursos
 
@@ -38,7 +36,7 @@
 
 ## 4. Casos de Uso
 
-Nesta iteração será implementado o caso de uso "Cadastrar Usuário", por ser o mais crítico do sistema.
+Nesta iteração serão implementados os casos de uso Fazer Login, Listar Categorias, Fazer Postagem e Visualizar Postagem.
 
 ## 5. Critérios de Avaliação
 
@@ -54,4 +52,4 @@ Nesta iteração será implementado o caso de uso "Cadastrar Usuário", por ser 
 
 * Criar Plano de Gamificação
 
-* Implementar casos de uso Fazer Login, Fazer Postagem, Visualizar Postagem e Avaliar Postagem
+* Implementar casos de uso Visualizar, Avaliar Postagem, Visualizar Perfil e Responder Postagem
