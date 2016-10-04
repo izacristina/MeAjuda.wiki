@@ -101,15 +101,15 @@ Para a criação de um tópico, os campos a serem preenchidos devem seguir as se
 |Conteúdo|Texto com tamanho livre|Sim|-|
 
 **RN13** - Visualizar tópico
+
+**Mutabilidade:** Média
+
 Um tópico deve conter titulo, descrição, avaliação e autor.
 
-**Mutabilidade:** Média
-
-
 **RN14** - Dados do login 
-Para realizar o login o usuário deve inserir nome ou nome de usuário, e senha.
 
 **Mutabilidade:** Média
 
+Para realizar o login o usuário deve inserir nome ou nome de usuário, e senha.
 
 
