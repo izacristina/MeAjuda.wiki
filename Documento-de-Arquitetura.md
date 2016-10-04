@@ -37,3 +37,5 @@ Usuário cadastrado: Usuário que possui cadastro no aplicativo.
 * Diagrama de Classes
 
 ![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Classes.png)
+
+[Clique aqui para aumentar](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Classes.png)
