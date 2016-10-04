@@ -12,6 +12,12 @@ Além do padrão Creator nativo da Orientação a Objetos, onde as classes criam
 
 - **Escola (Todo) e Endereço (Parte):** De forma semelhante ao tópico acima, um endereço só existirá se estiver vinculado à uma escola, logo, o todo (Escola), deverá ser responsável por disparar a criação da instância da parte (Endereço).
 
+Seguem as imagens dos relacionamentos em que o padrão Creator foi aplicado no diagrama de classes:
+
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/creator_1.png)
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/creator_2.pnghttps://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/creator_2.png)
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/creator_3.png)
+
 ## 2. Controller
 
 O padrão Controller define quem deve lidar com os eventos do sistema. No Android as Activities e Fragments disparam estes eventos, entretanto, no projeto MeAjuda? quem realmente define o que deve ser feito quando os eventos são disparados são as Presenters. Desta forma, as Activities e Fragments apenas captam os eventos, enquanto as Presenters definem o que fazer com eles, logo, são nelas que o padrão Controller foi aplicado.
