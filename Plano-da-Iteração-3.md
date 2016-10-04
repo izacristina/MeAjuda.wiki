@@ -49,3 +49,5 @@ Nesta iteração serão implementados os casos de uso Visualizar, Avaliar Postag
 ## 6. Planejamento da Próxima Iteração
 
 * Criar Plano de Gamificação
+
+* Implementar casos de uso Pesquisar Postagens, Filtrar Postagens, Criar Grupo e Visualizar Ranking de Usuários
