@@ -5,9 +5,8 @@
 
 **Pré-Condição:** O usuário não deve estar conectado à uma conta.
 
-Fluxo Principal
-
-    O usuário inicia a aplicação e seleciona a opção "entrar".
-    O usuário preenche os campos de usuário cadastrado. [RN13]
+### Fluxo Principal
+    1. O usuário inicia a aplicação e seleciona a opção "entrar".
+    2. O usuário preenche os campos de usuário cadastrado. [RN13]
     
 
