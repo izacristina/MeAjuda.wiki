@@ -81,7 +81,9 @@ As categorias de tópicos são:
 - Artes
 - Outras
 
-RN11 Visibilidade de dados do Perfil
+***
+
+**RN11** - Visibilidade de dados do Perfil
 
 **Mutabilidade:** Alta
 
