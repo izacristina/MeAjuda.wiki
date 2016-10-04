@@ -9,7 +9,7 @@
 ### Fluxo Principal
 
 1. O usuário  clica na opção "Criar Tópico"
-2. O usuário preenche o título e o conteúdo da pergunta. [RN12] [FA01] [FA02]
+2. O usuário preenche o título e o conteúdo da pergunta. [ [RN12] ](https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio) [FA01] [FA02]
 3. O botão “Enviar” é pressionado
 4. Uma mensagem informa o usuário que a perguntada foi registrada.
 5. O usuário é redirecionado para a visualização do tópico.
