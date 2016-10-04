@@ -54,4 +54,4 @@ Nesta iteração será implementado o caso de uso "Cadastrar Usuário", por ser 
 
 * Criar Plano de Gamificação
 
-* Implementar casos de uso Fazer Login, Fazer Postagem, Visualizar Postagem e Avaliar Postagem
+* Implementar casos de uso Fazer Login, Criar Tópico, Visualizar Tópico e Avaliar Tópico
