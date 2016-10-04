@@ -1,12 +1,12 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 05 de setembro e se finaliza no dia 19 de setembro, com duração de duas semanas. Nessa iteração, os documentos e o código serão refinados a fim de atualizá-los de acordo com as novas necessidades identificadas e aplicar os padrões GRASP.</p>
+<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 05 de setembro e se finaliza no dia 19 de setembro, com duração de duas semanas. Nessa iteração, os documentos serão refinados a fim de atualizá-los de acordo com as novas necessidades identificadas.</p>
 
 ## 2. Plano da Iteração
 
 ### 2.1. Atividades da Iteração
 
-* **Atualizar Documentação e Código:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar novas necessidades identificadas no projeto e para aplicação dos padrões GRASP.
+* **Atualizar Documentação:**  Toda a documentação desenvolvida será atualizada para acompanhar novas necessidades identificadas no projeto.
 
 * **Fazer Login:**  Será especificado e implementado o Caso de Uso Fazer Login.
 
