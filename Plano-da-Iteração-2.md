@@ -12,9 +12,9 @@
 
 * **Listar Categorias:**  Será especificado e implementado o Caso de Uso Listar Categorias.
 
-* **Fazer Postagem:** Será especificado e implementado o Caso de Uso Fazer Postagem.
+* **Fazer Tópico:** Será especificado e implementado o Caso de Uso Fazer Tópico.
 
-* **Listar Postagens:** Será especificado e implementado o Caso de Uso Listar Postagens.
+* **Listar Tópicos:** Será especificado e implementado o Caso de Uso Listar Tópicos.
 
 ## 3. Recursos
 
@@ -44,10 +44,10 @@ Nesta iteração serão implementados os casos de uso Fazer Login, Listar Catego
 
 * Aprovação dos artefatos por toda a equipe
 
-* Aprovação da implementação do caso de uso Cadastrar Usuário por toda equipe
+* Aprovação da implementação dos caso de usos 
 
 ## 6. Planejamento da Próxima Iteração
 
 * Refinar Documentos 
 
-* Implementar casos de uso Visualizar, Avaliar Postagem, Visualizar Perfil e Responder Postagem
+* Implementar casos de uso Visualizar Tópico, Avaliar Tópico, Visualizar Perfil e Responder Tópico
