@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 05 de setembro e se finaliza no dia 19 de setembro, com duração de duas semanas. Nessa iteração, serão desenvolvidos os documentos de visão e arquitetura, as regras de negócio, o modelo de domínio, diagrama de sequência do sistema, além do desenvolvido o caso de uso cadastrar usuário.</p>
+<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 05 de setembro e se finaliza no dia 19 de setembro, com duração de duas semanas. Nessa iteração, os documentos serão refinados a fim de atualizá-los de acordo com as novas necessidades identificadas.</p>
 
 ## 2. Plano da Iteração
 
@@ -49,7 +49,5 @@ Nesta iteração serão implementados os casos de uso Fazer Login, Listar Catego
 ## 6. Planejamento da Próxima Iteração
 
 * Refinar Documentos 
-
-* Criar Plano de Gamificação
 
 * Implementar casos de uso Visualizar, Avaliar Postagem, Visualizar Perfil e Responder Postagem
