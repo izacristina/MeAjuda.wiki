@@ -81,3 +81,9 @@ As categorias de tópicos são:
 - Artes
 - Outras
 
+RN11 Visibilidade de dados do Perfil
+
+**Mutabilidade:** Alta
+
+ Ao visualizar um perfil, O usuário tem acesso ao primeiro nome, ultimo nome, nome de usuário, email, perguntas e respostas do usuário visitado.
+
