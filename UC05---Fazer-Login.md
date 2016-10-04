@@ -8,5 +8,4 @@
 ### Fluxo Principal
     1. O usuário inicia a aplicação e seleciona a opção "entrar".
     2. O usuário preenche os campos de usuário cadastrado. [RN13]
-    
-
+    3. O usuário clica no botão "entrar"
