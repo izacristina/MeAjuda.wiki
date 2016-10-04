@@ -24,3 +24,5 @@ O padrão da Invenção Pura é utilizado para atribuir um conjunto de responsab
 
 - São altamente coesas, isto é, cada classe tem a responsabilidade única de comunicar os dados da sua entidade referente da aplicação para o banco de dados e vice-versa.
 - São classes artificiais que não representam um conceito do domínio do problema.
+
+- Implementação no código: [Classes do pacote DAO](https://github.com/izacristina/Desenho2016-02/tree/devel/MeAjuda/app/src/main/java/com/mathheals/meajuda/dao)
