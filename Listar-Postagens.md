@@ -5,6 +5,6 @@
 **Pré-Condição:** Não Há
 ### Fluxo Principal
 
-    1. O usuário inicia o aplicativo
-    2. O sistema lista todas as postagens existentes [RN10]
-    3. O Caso de Uso é encerrado
+1. O usuário inicia o aplicativo
+2. O sistema lista todas as postagens existentes [RN10]
+3. O Caso de Uso é encerrado
