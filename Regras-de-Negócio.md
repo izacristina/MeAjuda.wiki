@@ -110,6 +110,6 @@ Um tópico deve conter titulo, descrição, avaliação e autor.
 
 **Mutabilidade:** Média
 
-Para realizar o login o usuário deve inserir nome ou nome de usuário, e senha.
+Para realizar o login o usuário deve inserir e-mail ou nome de usuário, e senha.
 
 
