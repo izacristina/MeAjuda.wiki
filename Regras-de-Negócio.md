@@ -112,4 +112,10 @@ Um tópico deve conter titulo, descrição, avaliação e autor.
 
 Para realizar o login o usuário deve inserir e-mail ou nome de usuário, e senha.
 
+**RN15** - Avaliação de tópicos
+
+**Mutabilidade:** Baixa
+
+A avaliação será em +1 ou -1.
+
 
