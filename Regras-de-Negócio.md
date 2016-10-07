@@ -87,7 +87,7 @@ As categorias de tópicos são:
 
 **Mutabilidade:** Alta
 
- Ao visualizar um perfil, O usuário tem acesso ao primeiro nome, ultimo nome, nome de usuário, email, perguntas e respostas do usuário visitado.
+ Ao visualizar um perfil, o usuário tem acesso ao primeiro nome e último nome, nome de usuário, número de perguntas e respostas feitas, e sua pontuação no aplicativo.
 
 **RN12** - Dados de criação de um tópico
 
