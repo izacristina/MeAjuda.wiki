@@ -29,7 +29,7 @@
 | Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
 
 
-Nesta iteração serão implementados os casos de uso: Pesquisar Postagem, Filtrar Postagem, Listar Postagem, Listar Escolas, Pesquisar Escolas, Filtrar escolas, Deletar conta, Criar grupo, Avaliar Postagem, Editar Postagem. .
+Nesta iteração serão implementados os casos de uso: Visualizar ranking de escolas,Visualizar perfil das escolas, Visualizar ranking de usuários, Pesquisar Tópicos, Pesquisar Escola, Editar Perfil, Criar Grupo, Avaliar Tópico.
 ## 5. Critérios de Avaliação
 
 * Conclusão de todas as atividades planejadas para a iteração
