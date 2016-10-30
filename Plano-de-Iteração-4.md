@@ -27,9 +27,9 @@
 |-------|----------|
 |4 Computadores com no mínimo 2GB de RAM e 2GB de espaço livre no disco rígido| Utilizado para desenvolvimento do aplicativo, artefatos do projeto e gerenciamento do mesmo |
 | Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
-Pesquisar Postagem, Filtrar Postagem, Listar Postagem, Listar Escolas, Pesquisar Escolas, Filtrar escolas, Deletar conta, Criar grupo, Avaliar Postagem, Editar Postagem.
 
-Nesta iteração serão implementados os casos de uso .
+
+Nesta iteração serão implementados os casos de uso: Pesquisar Postagem, Filtrar Postagem, Listar Postagem, Listar Escolas, Pesquisar Escolas, Filtrar escolas, Deletar conta, Criar grupo, Avaliar Postagem, Editar Postagem. .
 ## 5. Critérios de Avaliação
 
 * Conclusão de todas as atividades planejadas para a iteração
