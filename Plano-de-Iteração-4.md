@@ -8,14 +8,14 @@
 
 * **Atualizar Documentação e Código:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GRASP.
 
-* **Visualizar ranking de escolas:
-* **Visualizar perfil das escolas:
-* **Visualizar ranking de usuários:
-* **Pesquisar Tópicos:
-* **Pesquisar Escola:
-* **Editar Perfil:
-* **Criar Grupo:
-* **Avaliar Tópico:
+* **Visualizar ranking de escolas:**
+* **Visualizar perfil das escolas:**
+* **Visualizar ranking de usuários:**
+* **Pesquisar Tópicos:**
+* **Pesquisar Escola:**
+* **Editar Perfil:**
+* **Criar Grupo:**
+* **Avaliar Tópico:**
 
 ## 3. Recursos
 
