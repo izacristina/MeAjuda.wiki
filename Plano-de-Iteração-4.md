@@ -28,7 +28,7 @@
 |4 Computadores com no mínimo 2GB de RAM e 2GB de espaço livre no disco rígido| Utilizado para desenvolvimento do aplicativo, artefatos do projeto e gerenciamento do mesmo |
 | Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
 
-
+## 4. Casos de Uso  
 Nesta iteração serão implementados os casos de uso: Visualizar ranking de escolas,Visualizar perfil das escolas, Visualizar ranking de usuários, Pesquisar Tópicos, Pesquisar Escola, Editar Perfil, Criar Grupo, Avaliar Tópico.
 ## 5. Critérios de Avaliação
 
