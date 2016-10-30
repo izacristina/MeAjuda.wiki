@@ -27,8 +27,7 @@
 |-------|----------|
 |4 Computadores com no mínimo 2GB de RAM e 2GB de espaço livre no disco rígido| Utilizado para desenvolvimento do aplicativo, artefatos do projeto e gerenciamento do mesmo |
 | Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
-
-## 4. Casos de Uso
+Pesquisar Postagem, Filtrar Postagem, Listar Postagem, Listar Escolas, Pesquisar Escolas, Filtrar escolas, Deletar conta, Criar grupo, Avaliar Postagem, Editar Postagem.
 
 Nesta iteração serão implementados os casos de uso .
 ## 5. Critérios de Avaliação
