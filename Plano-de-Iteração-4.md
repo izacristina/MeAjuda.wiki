@@ -8,8 +8,8 @@
 
 * **Atualizar Documentação e Código:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GRASP.
 
-* **Visualizar ranking de escolas:**
-* **Visualizar perfil das escolas:**
+* **Visualizar ranking de escolas:** Será especificado e implementado o Caso de Uso
+* **Visualizar perfil das escolas:**  Será especificado e implementado o Caso de Uso
 * **Visualizar ranking de usuários:**
 * **Pesquisar Tópicos:**
 * **Pesquisar Escola:**
