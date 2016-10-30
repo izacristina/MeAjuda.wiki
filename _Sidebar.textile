@@ -13,7 +13,7 @@
 
 **Padrões de Projeto**
 # "GRASP":https://github.com/izacristina/Desenho2016-02/wiki/GRASP  
-# "GOF":https://github.com/izacristina/Desenho2016-02/wiki/GRASP  
+# "GOF":https://github.com/izacristina/Desenho2016-02/wiki/GOF  
 
 **Gerência de Projeto**
 # "Plano da Iteração 01":https://github.com/izacristina/Desenho2016-02/wiki/Plano-da-Itera%C3%A7%C3%A3o-1
