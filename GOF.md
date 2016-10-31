@@ -5,4 +5,8 @@ exemplo de aplicação de Singleton
 ## 2. Strategy  
   O padrão Strategy foi utilizado para a realização da busca de usuários por escola e por nome, com contexto.   
 ![](http://oi63.tinypic.com/2rqnf3s.jpg)
-## 3. Builder  
+## 3. TemplateMethod
+  O padrão TemplateMethod foi utilizado na implementação do processamento da avaliação do usuário.
+![](https://raw.githubusercontent.com/wiki/izacristina/MeAjuda/template_method.png)
+
+  
