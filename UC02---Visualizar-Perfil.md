@@ -12,7 +12,7 @@
 2. O usuário acessa a categoria de sua preferência.
 4. O usuário seleciona um tópico da lista de tópicos da categoria.
 3. O usuário clica no nome do usuário participante do tópico.
-4. o usuário tem acesso a página de visualizar perfil do usuário selecionado. [ [RN11] ](https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio)
+4. O usuário tem acesso a página de visualizar perfil do usuário selecionado. [ [RN11] ](https://github.com/izacristina/Desenho2016-02/wiki/Regras-de-Neg%C3%B3cio)
 5. O caso de uso é encerrado.
 
 ### Fluxo Alternativo 01

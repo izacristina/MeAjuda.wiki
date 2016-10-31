@@ -6,7 +6,7 @@
 
 ### 2.1. Atividades da Iteração
 
-* **Atualizar Documentação e Código:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GRASP.
+* **Atualizar Documentação e Código:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GOF.
 
 * **Visualizar Tópico:**  Será especificado e implementado o Caso de Uso Visualizar Tópico.
 
