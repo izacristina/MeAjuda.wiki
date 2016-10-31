@@ -7,9 +7,11 @@
 ### 2.1. Atividades da Iteração
 
 * **Implementar GOFs:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GOFs.
-* **Implementar Gamificação dos níveis:**  Implementar a gamificação que permite o usuário subir de nível no aplicativo.
-* **Melhorar View:**  Melhorar a view dos casos de uso já implementados.
-* **Editar Perfil:**  Será especificado e implementado o Caso de Uso Editar Perfil.
+* **Visualizar perfil das escolas:**  Será especificado e implementado o Caso de Uso Visualizar perfil das escolas.
+* **Avaliar Tópico:**  Será especificado e implementado o Caso de Uso Avaliar Tópico.
+* **Pesquisar Tópicos:**  Será especificado e implementado o Caso de Uso Pesquisar Tópicos.
+* **Pesquisar Escolas:**  Será especificado e implementado o Caso de Uso Pesquisar Escolas.
+* **Pesquisar Usuários:**  Será especificado e implementado o Caso de Uso Pesquisar Usuários.
 
 ## 3. Recursos
 
@@ -30,7 +32,7 @@
 | Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
 
 ## 4. Casos de Uso  
-Nesta iteração será implementado o caso de uso Editar Perfil.
+Nesta iteração serão implementados os casos de uso Visualizar perfil das escolas, Avaliar Tópico, Pesquisar Tópicos, Pesquisar Escolas e Pesquisar Usuários.
 
 ## 5. Critérios de Avaliação
 
