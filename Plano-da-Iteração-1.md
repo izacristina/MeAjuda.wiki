@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto. Nessa iteração, serão desenvolvidos os documentos de visão e arquitetura, as regras de negócio, o modelo de domínio, diagrama de sequência do sistema, além do desenvolvido o caso de uso cadastrar usuário.</p>
+<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 22 de agosto e se finaliza no dia 05 de setembro, com duração de duas semanas. Nessa iteração, serão desenvolvidos os documentos de visão e arquitetura, as regras de negócio, o modelo de domínio, diagrama de sequência do sistema, além do desenvolvido o caso de uso cadastrar usuário.</p>
 
 ## 2. Plano da Iteração
 
@@ -48,11 +48,10 @@ Nesta iteração será implementado o caso de uso "Cadastrar Usuário", por ser 
 
 * Aprovação da implementação do caso de uso Cadastrar Usuário por toda equipe
 
-
 ## 6. Planejamento da Próxima Iteração
 
 * Refinar Documentos 
 
 * Criar Plano de Gamificação
 
-* Implementar casos de uso Fazer Login, Fazer Postagem, Visualizar Postagem e Avaliar Postagem
+* Implementar casos de uso Fazer Login, Criar Tópico, Visualizar Tópico e Avaliar Tópico

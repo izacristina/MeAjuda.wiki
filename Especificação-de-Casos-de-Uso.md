@@ -1,34 +1,13 @@
-# UC01 - Cadastrar Usuário
+## Casos de Uso 
 
-**Descrição:** Um usuário ainda não registrado no aplicativo deseja efetuar seu cadastro no aplicativo Me aAuda para ter acesso a mais funcionalidades restritas a quem já é cadastrado no aplicativo.
-
-**Ator:** Usuário Visitante
-
-**Pré-Condição:** O usuário não deve estar conectado à uma conta.
-
-### Fluxo Principal
-
-1. O usuário inicia o aplicativo
-2. O usuário  clica no botão “Cadastrar-se” [FA01] [FA02]
-3. O usuário preenche as  informações do cadastro [RN01] [FE01] [FA01] [FA02]
-4. O botão “Enviar” é pressionado
-5. Uma mensagem informa o usuário que o cadastro foi efetuado
-
-### Fluxo de Exceção 01
-
-1. O usuário preenche alguma das informações do formulário de cadastro de forma incorreta
-2. O sistema apresenta uma mensagem de erro ao usuário
-3. O sistema limpa o(s) campo(s) errado(s)
-4. O usuário volta ao passo 3 do fluxo principal
-
-### Fluxo Alternativo 01
-
-1. O usuário já iniciou o preenchimento do formulário de cadastro, porém decide cancelar a operação
-2. O usuário clica no botão “Cancelar” 
-3. O sistema volta para a tela inicial
-
-### Fluxo Alternativo 02
-
-1. O usuário iniciou o seu cadastro
-2. O usuário decide clicar no botão “voltar” de seu aparelho smartphone
-3. O sistema volta para a tela inicial
+- [UC01 - Cadastrar Usuário](https://github.com/izacristina/Desenho2016-02/wiki/UC01---Cadastrar-Usu%C3%A1rio)
+- [UC02 - Visualizar Perfil](https://github.com/izacristina/Desenho2016-02/wiki/UC02---Visualizar-Perfil)
+- [UC03 - Listar Categorias](https://github.com/izacristina/Desenho2016-02/wiki/UC03---Listar-Categorias)
+- [UC04 - Visualizar Tópico](https://github.com/izacristina/Desenho2016-02/wiki/UC04---Visualizar-T%C3%B3pico)
+- [UC05 - Fazer Login](https://github.com/izacristina/Desenho2016-02/wiki/UC05---Fazer-Login)
+- [UC06 - Criar Tópico](https://github.com/izacristina/Desenho2016-02/wiki/UC06---Criar-T%C3%B3pico)
+- [UC07 - Avaliar Tópico](https://github.com/izacristina/Desenho2016-02/wiki/UC07---Avaliar-T%C3%B3pico)
+- [UC08 - Responder Tópico](https://github.com/izacristina/Desenho2016-02/wiki/UC08---Responder-T%C3%B3pico)
+- [UC09 - Listar Tópicos](https://github.com/izacristina/Desenho2016-02/wiki/UC09---Listar-T%C3%B3picos)
+- [UC10 - Ranking de Escolas](https://github.com/izacristina/MeAjuda/wiki/Visualizar--Ranking-de-Escola)
+- [UC11 - Ranking de Usuário] (https://github.com/izacristina/MeAjuda/wiki/UC11---Visualizar-Ranking-de-Usuario)

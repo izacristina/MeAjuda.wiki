@@ -60,3 +60,62 @@ Para o cadastro do usuário o preenchimento dos campos deve seguir as seguintes 
 **Mutabilidade:** Média
 
 Para avaliar uma postagem o usuário pode optar por positivo ou negativo.
+
+**RN10** - Categorias Existentes.
+
+**Mutabilidade:** Baixa
+
+As categorias de tópicos são:
+- Português
+- Matemática
+- Inglês
+- Espanhol
+- Física
+- Química
+- Biologia
+- História
+- Geografia
+- Filosofia
+- Sociologia
+- Educação Física
+- Artes
+- Outras
+
+***
+
+**RN11** - Visibilidade de dados do Perfil
+
+**Mutabilidade:** Alta
+
+ Ao visualizar um perfil, o usuário tem acesso ao primeiro nome e último nome, nome de usuário, número de perguntas e respostas feitas, e sua pontuação no aplicativo.
+
+**RN12** - Dados de criação de um tópico
+
+**Mutabilidade:** Média
+
+Para a criação de um tópico, os campos a serem preenchidos devem seguir as seguintes especificações:
+
+|Campo|Formato|Obrigatoriedade|Valor|
+|-----|-------|---------------|-----|
+|Título|Texto com até 500 caracteres|Sim|-|
+|Conteúdo|Texto com tamanho livre|Sim|-|
+
+**RN13** - Visualizar tópico
+
+**Mutabilidade:** Média
+
+Um tópico deve conter titulo, descrição, avaliação e autor.
+
+**RN14** - Dados do login 
+
+**Mutabilidade:** Média
+
+Para realizar o login o usuário deve inserir e-mail ou nome de usuário, e senha.
+
+**RN15** - Avaliação de tópicos
+
+**Mutabilidade:** Baixa
+
+A avaliação será em +1 ou -1.
+
+

@@ -1,6 +1,6 @@
 # 1. Introdução
 
-<p align="justify">Este documento tem como objetivo apresentar e explicar as decisões arquiteturais relativas aos padrões, às restrições e demais características da arquitetura do sistema NOMEDOAPP.</p>
+<p align="justify">Este documento tem como objetivo apresentar e explicar as decisões arquiteturais relativas aos padrões, às restrições e demais características da arquitetura do sistema MeAjuda!.</p>
 
 # 2. Representação da Arquitetura
 
@@ -16,16 +16,26 @@
 
 ## 4.1. Atores
 
+Usuário visitante: Usuário que possui o aplicativo instalado em seu dispositivo mobile, mas ainda não está cadastrado na aplicação.
+
+Usuário cadastrado: Usuário que possui cadastro no aplicativo.
+
 ## 4.2. Diagrama de Casos de Uso
 
-![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Casos-de-Uso.png)
-
-## 4.3. Descrição dos Casos de Uso
+![](https://s17.postimg.org/4ffr2g12n/Use_Case_Diagram0.png)
 
 # 5. Visão Lógica
 
 ## 5.1. Visão Geral
 
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Pacote.png)
+
 ## 5.2. Visão de Implementação
 
 <p align="justify">Na implementação, cada uma das camadas do padrão escolhido será representada através de pacotes. O pacote View deverá conter as activities (classes gerenciadoras de interface com o usuário) do projeto. De acordo com os padrões de desenvolvimento Android, os arquivos XML devem ficar em uma pasta separada das classes Java e por isso, apesar dos arquivos XML também integrarem a camada View, eles deverão ficar em um pasta separada, fora do pacote View. O pacote Presenter deverá conter as classes da camada Presenter e, de forma análoga, o pacote Model deverá conter as classes da camada Modelo.</p>
+
+* Diagrama de Classes
+
+![](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Classes.png)
+
+[Clique aqui para aumentar](https://raw.githubusercontent.com/wiki/izacristina/Desenho2016-02/Diagrama-de-Classes.png)
