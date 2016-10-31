@@ -30,7 +30,8 @@
 | Internet | Utilizada para acesso remoto ao código-fonte, artefatos na nuvem e realização de pesquisas |
 
 ## 4. Casos de Uso  
-Nesta iteração serão implementados os casos de uso: Visualizar perfil das escolas, Editar Perfil e Avaliar Tópico.
+Nesta iteração será implementado o caso de uso Editar Perfil.
+
 ## 5. Critérios de Avaliação
 
 * Conclusão de todas as atividades planejadas para a iteração
