@@ -1,6 +1,6 @@
 ## 1. Introdução
 
-<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, que se iniciou no dia 31 de outubro e se finaliza no dia 21 de novembro, com duração de três semanas. Nessa iteração, os documentos e o código serão refinados a fim de atualizá-los de acordo com as novas necessidades identificadas e aplicar os padrões GOF, além disso, alguns casos de uso serão implementados.</p>
+<p align="justify">Esse documento tem por objetivo organizar as atividades e tarefas a serem realizadas na primeira iteração do projeto, com início no dia 03 de outubro e fim no dia 17 de outubro, com duração de duas semanas. Nessa iteração, os documentos e o código serão refinados a fim de atualizá-los de acordo com as novas necessidades identificadas e aplicar os padrões GOF, além disso, alguns casos de uso serão implementados.</p>
 
 ## 2. Plano da Iteração
 
