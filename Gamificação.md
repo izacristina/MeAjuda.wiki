@@ -8,3 +8,5 @@
 6. Gênio
 
 **Ranking:** Haverá um ranking com os 15 usuários com melhor pontuação
+
+**Badges (Medalhas):** O usuário ganhará medalhas de acordo com suas conquistas no aplicativo
