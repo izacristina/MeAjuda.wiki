@@ -10,3 +10,4 @@
 - [UC08 - Responder Tópico](https://github.com/izacristina/Desenho2016-02/wiki/UC08---Responder-T%C3%B3pico)
 - [UC09 - Listar Tópicos](https://github.com/izacristina/Desenho2016-02/wiki/UC09---Listar-T%C3%B3picos)
 - [UC10 - Ranking de Escolas](https://github.com/izacristina/MeAjuda/wiki/Visualizar--Ranking-de-Escola)
+- [UC11 - Ranking de Usuário] (https://github.com/izacristina/MeAjuda/wiki/UC11---Visualizar-Ranking-de-Usuario)
