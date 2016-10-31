@@ -1,1 +1,8 @@
-ooo
+## 1. Singleton  
+  O padrão Singleton, que faz com que apenas uma instância da classe possa ser criada foi aplicado às classes Presenters da aplicação, para que dessa forma elas sejam instanciadas somente uma vez.  
+![](http://oi64.tinypic.com/eajf36.jpg)  
+exemplo de aplicação de Singleton  
+## 2. Strategy  
+  O padrão Strategy foi utilizado para a realização da busca de usuários por escola e por nome, com contexto.   
+![](http://oi63.tinypic.com/2rqnf3s.jpg)
+## 3. Builder  
