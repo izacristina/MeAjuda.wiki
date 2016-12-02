@@ -69,4 +69,11 @@ O padrão Facade foi utilizado na implementação do ranking de usuários.
 O padrão state foi utilizado no controle dos estados de login do usuário, isto é, logado e não logado.
 
 [[state.png]]
+
+### 6.1. Código
   
+<a href="https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/State.java">State</a>
+<br>
+<a href="https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/LoggedIn.java">LoggedIn</a>
+<br>
+<a href="https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/NotLoggedIn.java">NotLoggedIn</a>
