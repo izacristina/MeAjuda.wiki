@@ -11,9 +11,11 @@ Além disso, o _SharedPreferences_ do Android também funciona como um Singleton
 ## 2. Strategy  
   O padrão Strategy foi utilizado para a realização da busca de usuários por escola e por nome, com contexto.
    
-[[strategy.png]]
+[[strategy1.png]]
 
 ### 2.1. Código
+
+**Context:** [SearchActivity](https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/view/SearchActivity.java)
 
 **Strategy:** [SearchStrategy](https://github.com/izacristina/MeAjuda/blob/observer/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/SearchStrategy.java)
 
