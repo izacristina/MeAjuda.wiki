@@ -67,5 +67,6 @@ O padrão Facade foi utilizado na implementação do ranking de usuários.
 ## 6. State
 
 O padrão state foi utilizado no controle dos estados de login do usuário, isto é, logado e não logado.
+
 [[state.png]]
   
