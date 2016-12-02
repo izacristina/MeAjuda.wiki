@@ -1,4 +1,4 @@
-# UC13 - Pesquisar Tópicos
+# UC14 - Pesquisar Usuários
 
 **Descrição:** Permite que o usuário busque usuários pelo nome ou parte do nome do mesmo.
 
