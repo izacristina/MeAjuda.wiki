@@ -36,6 +36,6 @@ Usuário cadastrado: Usuário que possui cadastro no aplicativo.
 
 * Diagrama de Classes
 
-[[diagrama_iteracao_5.png]]
+[[Diagrama-de-Classes-final.png]]
 
-[Clique aqui para aumentar](https://github.com/izacristina/MeAjuda/wiki/diagrama_iteracao_5.png)
+[Clique aqui para aumentar](https://raw.githubusercontent.com/wiki/izacristina/MeAjuda/Diagrama-de-Classes-final.png)

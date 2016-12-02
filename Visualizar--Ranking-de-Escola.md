@@ -1,6 +1,6 @@
 # UC10 - Visualizar Ranking de Escola
 
-**Descrição:** O sistema deve listar as 15 escolas melhores pontuadas em um ranking.
+**Descrição:** O sistema deve listar as escolas ordenadas pela sua pontuação no aplicativo.
 
 **Ator:** Usuário Visitante e Registrado
 
@@ -9,5 +9,5 @@
 ### Fluxo Principal
 
 1. O usuário inicia o aplicativo
-2. O usuário clica no botão "Visualizar Ranking de Escola".
-3. O sistema mostra 15 escolas melhor avaliada.
+2. O usuário clica na opção "Ranking de Escolas".
+3. O sistema lista as escolas ordenadas pela sua pontuação no aplicativo.
