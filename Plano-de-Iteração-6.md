@@ -7,7 +7,6 @@
 ### 2.1. Atividades da Iteração
 
 * **Implementar GOFs:**  Toda a documentação e código já desenvolvidos serão atualizados para acompanhar as novas necessidades identificadas no projeto e aplicar os padrões GOFs.
-* **Melhorar View:**  Melhorar a view dos casos de uso já implementados.
 * **Visualizar ranking de usuários:**  Será especificado e implementado o Caso de Uso Visualizar ranking de usuários.
 * **Visualizar ranking de escolas:**  Será especificado e implementado o Caso de Uso Visualizar ranking de escolas.
 
