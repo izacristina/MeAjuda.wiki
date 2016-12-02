@@ -56,9 +56,9 @@ O padrão TemplateMethod foi utilizado na implementação do processamento da av
 
 ## 5. Facade
 O padrão Facade foi utilizado na implementação do ranking de usuários.
-![]()
+![](https://raw.githubusercontent.com/wiki/izacristina/MeAjuda/facade.png)
 
-### 4.1. Código
+### 5.1. Código
 
 <a href="https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/RankingFacade.java">RankingFacade</a>
 <br>
