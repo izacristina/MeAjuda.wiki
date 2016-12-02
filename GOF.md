@@ -53,4 +53,15 @@ O padrão TemplateMethod foi utilizado na implementação do processamento da av
 <br>
 **Classe Concreta:**
 <a href="https://github.com/izacristina/MeAjuda/blob/observer/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/ConcreteProcessRating.java">ConcreteProcessRating</a>
+
+## 5. Facade
+O padrão Facade foi utilizado na implementação do ranking de usuários.
+![]()
+
+### 4.1. Código
+
+<a href="https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/presenter/RankingFacade.java">RankingFacade</a>
+<br>
+<a href="https://github.com/izacristina/MeAjuda/blob/master/MeAjuda/app/src/main/java/com/mathheals/meajuda/dao/UserDAO.java">UserDAO</a>
+
   
