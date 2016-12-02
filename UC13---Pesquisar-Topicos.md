@@ -15,5 +15,5 @@
 5. O caso de uso é encerrado
 
 ### Fluxo de Exceção - FE01
-1. Se no passo 4 do fluxo principal nenhum tópico for encontrado com o título ou parte do título digitado, então deve ser mostrada uma mensagem que informe que nenhum título foi encontrada.
+1. Se no passo 4 do fluxo principal nenhum tópico for encontrado com o título ou parte do título digitado, então deve ser mostrada uma mensagem que informe que nenhum tópico foi encontrado.
 2. O fluxo retorna para o passo 5 do fluxo principal.
